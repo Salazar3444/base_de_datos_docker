@@ -1,0 +1,31 @@
+Table Transaccion {
+    id serial [pk, not null]
+    cuenta int [not null] // FK
+    tipo varchar(30)
+    monto decimal(12,2)
+    fecha_hora timestamp
+    descripcion text
+}
+ cuenta,tipo,monto
+
+ 
+ (100542341,"corriente",1.046.452),
+ (120031464,"corriente",2.421.645),
+ (136004114,"ahorros",1.541.214),
+ (136454411,"corriente",4.456.978),
+ (130042411,"ahorros",4.654.214),
+ (111645411,"ahorros",4.234.254),
+ (116424491,"corriente",8.412.234),
+ (176884411,"corriente",7.412.123),
+ (194452711,"ahorros",1.784.112),
+ (136454211,"corriente",5.124.569),
+ (133332411,"ahorros",2.785.123),
+ (134452411,"ahorros",7.452.231),
+ (131424411,"corriente",600.000),
+ (145411211,"corriente",3.210.458),
+ (136424418,"ahorros",3.145.879),
+ (136424441,"ahorros",2.147.896),
+ (134524221,"corriente",6.454.689),
+ (133382411,"ahorros",8.456.874),
+ (100644411,"ahorros",3.478.963),
+ (136420411,"ahorros",2.123.456),

@@ -1,0 +1,31 @@
+Table Cuenta {
+    id serial [pk]
+    usuario int [not null] // FK 
+    tipo varchar(50)
+    saldo decimal(17,2)
+    fecha_apertura date
+    estado varchar(20)
+}
+     usuario,tipo,saldo,estado
+
+    ("sebassala25","ahorros",120000,"abierta"),
+    ("alexher45","corriente",60000,"cerrada"),
+    ("mausala25","ahorros",2230000,"abierta"),
+    ("juandiegop56","corriente",620000,"cerrada"),
+    ("pedrohe413","ahorros",720000,"cerrada"),
+    ("santiag01","corriente",820000,"abierta"),
+    ("jerferr58","ahorros",220000,"cerrada"),
+    ("sala88","ahorros",420000,"abierta"),
+    ("fernando4","corriente",10000,"cerrada"),
+    ("anajk45","corriente",3320000,"abierta"),
+    ("isabelass","ahorros",450000,"abierta"),
+    ("sebasfe41","corriente",30000,"cerrada"),
+    ("elizaped4","ahorros",20000,"cerrada"),
+    ("didier499","corriente",1110000,"abierta"),
+    ("camila4","ahorros",5220000,"abierta"),
+    ("adrianperez12","corriente",90000,"cerrada"),
+    ("valery444","ahorros",980000,"cerrada"),
+    ("sanfer00","corriente",9950000,"abierta"),
+    ("ssal90","ahorros",1000,"abierta"),
+    ("sara12","corriente",27000,"abierta"),
+    ("cristianhernan45","ahorros",190000,"abierta")

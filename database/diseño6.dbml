@@ -1,0 +1,34 @@
+Table Prestamo {
+    id serial [pk]
+    usuario int [not null] // FK
+    monto decimal(15,2)
+    tasa_interes decimal(5,2)
+    fecha_inicio date
+    fecha_fin date
+    estado varchar(20)
+}
+
+monto,tasa_interes,estado
+
+  (100000,5,2,"aceptado")
+  (200000,5,2,"aceptado")
+  (700000,5,2,"rechazado")
+  (9800000,5,2,"aceptado")
+  (1100000,5,2,"rechazado")
+  (1600000,5,2,"rechazado")
+  (3200000,5,2,"aceptado")
+  (2200000,5,2,"rechazado")
+  (800000,5,2,"rechazado")
+  (8800000,5,2,"aceptado")
+  (9900000,5,2,"rechazado")
+  (4400000,5,2,"aceptado")
+  (400000,5,2,"rechazado")
+  (20000000,5,2,"aceptado")
+  (9700000,5,2,"rechazado")
+  (9500000,5,2,"aceptado")
+  (1060000,5,2,"rechzado")
+  (3020000,5,2,"aceptado")
+  (9980000,5,2,"rechazado")
+  (6000000,5,2,"aceptado")
+
+

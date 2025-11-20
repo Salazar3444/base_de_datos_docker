@@ -1,0 +1,30 @@
+Table PagoPrestamo {
+    id serial [pk]
+    prestamo int [not null] // FK
+    monto_pagado decimal(12,2)
+    fecha_pago date
+    metodo_pago varchar(50)
+}
+    prestamo,monto_pagado,metodo_pago
+
+    (5.000.000,3.200.000,"efectivo"),
+    (7.000.000,1.000.000,"trasnferencia"),
+    (3.000.000,2.000.000,"trasnferencia"),
+    (2.000.000,2.000.000,"efectivo"),
+    (8.000.000,2.000.000,"trasnferencia"),
+    (2.000.000,1.000.000,"efectivo"),
+    (9.000.000,5.500.000,"efectivo"),
+    (10.000.000,1.500.000,"trasnferencia"),
+    (1.000.000,900.000,"trasnferencia"),
+    (2.000.000,1.500.000,"efectivo"),
+    (3.000.000,1.500.000,"trasnferencia"),
+    (2.000.000,500.000,"trasnferencia"),
+    (9.000.000,6.500.000,"efectivo"),
+    (4.000.000,3.500.000,"trasnferencia"),
+    (4.000.000,2.500.000,"efectivo"),
+    (1.000.000,200.000,"trasnferencia"),
+    (7.000.000,1.500.000,"efectivo"),
+    (9.000.000,8.500.000,"trasnferencia"),
+    (3.000.000,1.900.000,"efectivo"),
+    (2.000.000,1.700.000,"trasnferencia"),
+

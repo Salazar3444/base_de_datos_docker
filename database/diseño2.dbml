@@ -1,0 +1,30 @@
+Table Usuario {
+    id serial [pk]
+    rol varchar(13) [not null] 
+    nombre varchar(100) [not null]
+    direccion varchar(200)
+    telefono varchar(15)
+    email varchar(100)
+    fecha_registro date
+}
+nombre,direccion,telefono,email,
+
+            ("Sebastian","cr 2 8-34",3105812482,"sebastian163@gmail.com"),
+            ("Santiago","cr 3 8-44",3135355489,"santiago163@gmail.com"),
+            ("Julian","cr 4 2-54",3105889489,"julian163@gmail.com"),
+            ("Alejandro","cr 7 8-44",3115875489,"alejandro163@gmail.com"),
+            ("Andres","cr 9 6-43",3005875489,"andres163@gmail.com"),
+            ("Juan diego","cr 7 7-44",312545489,"juandiego163@gmail.com"),
+            ("Alejandra","cr 8 8-45",3175125489,"alejandra163@gmail.com"),
+            ("Pedro","cr 3 8-74",3001275489,"pedro163@gmail.com"),
+            ("Hernan","cr 9 8-44",3105875489,"hernan163@gmail.com"),
+            ("William","cr 3 3-44",3105875489,"william163@gmail.com"),
+            ("Elizabeth","cr 7 8-44",3105875489,"elizabeth163@gmail.com"),
+            ("Juan sebastian","cr 7 8-44",3105875489,"juansebastian163@gmail.com"),
+            ("Ararat","cr 10 8-48",3105115489,"ararat163@gmail.com"),
+            ("Andrey","cr 8-12",3105875489,"andrey163@gmail.com"),
+            ("Yerson","cr 7 1-51",3105872289,"yerson163@gmail.com"),
+            ("Didier","cr 10 8-75",3105871289,"didier163@gmail.com"),
+            ("Alfredo","cr 11 4-89",3105873289,"alfredo163@gmail.com"),
+            ("Yenny","cr 17 4-12",3101875488,"yenny163@gmail.com"),
+            ("Steven","cr 8 8-44",3109875487,"steven163@gmail.com")
